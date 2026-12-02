@@ -13,7 +13,7 @@ Combines instant global catchment delineation, longest flow paths, hydraulic slo
 ### 📥 Download & Quick Start
 
 [![Download build_pro.zip](https://img.shields.io/badge/📥_Download-build__pro.zip_(3.01_MB)-0284c7?style=for-the-badge)](https://github.com/Rakes001160/Global-Watershed-Tracer/releases/download/v2.4.0/build_pro.zip)
-[![Upgrade to Pro](https://img.shields.io/badge/⭐_Upgrade_to_Pro-₹300_%2F_month-16a34a?style=for-the-badge)](https://rzp.io/rzp/063VoYM4)
+[![Upgrade to Pro](https://img.shields.io/badge/⭐_Upgrade_to_Pro-₹300_%2F_month-16a34a?style=for-the-badge)](https://rzp.io/rzp/build-pro)
 
 #### **How to Install in QGIS (3 Clicks):**
 1. Download **[`build_pro.zip`](https://github.com/Rakes001160/Global-Watershed-Tracer/releases/download/v2.4.0/build_pro.zip)**.
@@ -44,10 +44,10 @@ Combines instant global catchment delineation, longest flow paths, hydraulic slo
 ### 💳 Pro Subscription & Licensing
 
 Unlock all Pro features for just **₹300 / month (Unlimited Catchments)**:
-👉 **[Click Here to Subscribe via Razorpay](https://rzp.io/rzp/063VoYM4)**
+👉 **[Click Here to Subscribe via Razorpay](https://rzp.io/rzp/build-pro)**
 
-- **Instant Key Delivery:** License key delivered automatically to your email upon payment.
-- **30-Day Guaranteed Offline Access:** Once activated, you can take your laptop into remote field sites without internet.
+- **Instant Auto-Download:** Immediately after payment, `build_pro.zip` downloads automatically — install via QGIS *Plugins → Install from ZIP* and activate with your payment email.
+- **30-Day Guaranteed Offline Access:** Once activated, you can take your laptop into remote field sites without internet (1 active PC at a time; transferable anytime).
 
 ---
 
